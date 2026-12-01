@@ -14,13 +14,11 @@
 
 # \## Навигация по дереву
 
-# \- \*\*Правила генерации и стиль (Промпт):\*\* https://githubusercontent.com
+\- \*\*Правила генерации и стиль (Промпт):\*\* https://github.com/RemasterZLO/knowledge-tree/blob/main/rules-generation.md
+- \*\*Словарь перевода логов (COR3):\*\* https://github.com/RemasterZLO/knowledge-tree/blob/main/logmiraCOR.md
+===
 
-# \- \*\*Словарь перевода логов (COR3):\*\* https://githubusercontent.com
+# \- \*\*Каталог персонажей:\*\* https://github.com/RemasterZLO/knowledge-tree/blob/main/characters-index.md
 
-# \- \*\*Каталог персонажей:\*\* https://githubusercontent.com
-
-# \- \*\*Лор, мир и локации:\*\* https://githubusercontent.com
-
-
+# \- \*\*Лор, мир и локации:\*\* https://github.com/RemasterZLO/knowledge-tree/blob/main/world-lore.md
 
